@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Contact Me</title>
+<style>
+
+.navbar {
+width: 100%;
+padding-bottom: 30px;
+display:flex;
+flex-direction: row;
+justify-content:flex-start;
+align-items:center;
+gap:25px;
+margin: 30px auto;
+}
+
+.navbar a{
+width: 110px;
+height: 110px;
+min-width: 110px;
+border-radius: 50%;
+background: #A68B86;
+background-color: #7B3F00;
+color: #FFFFFF;
+display: flex;
+text-decoration: none;
+display: flex;
+justify-content: center;
+align-items: center;
+text-align: center;
+text-decoration: none;
+font-weight: bold;
+font-size: 14px;
+}
+
+* {
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Segoe UI',Arial,Sans-serif;
+}
+
+body{
+background-color: #F7F3F0;
+color: #795584;
+min-height: 100vh;
+width: 100%;
+padding: 20px;
+margin: 0;
+display: block;
+}
+
+.contact-container{
+width:100%;
+max-width:none;
+min-height: 100vh;
+margin: 0;
+background:#fff;
+border-radius:20px;
+overflow: hidden;
+box-shadow:0 10px 30px rgba(121, 85, 132,0.15);
+text-align:left;
+}
+
+h1{
+background-color:#E8D8C3;
+color:#70452D;
+padding:30px 30px 5px;
+font-size:34px;
+text-align:left;
+}
+
+h2{ 
+background-color:#E8D8C3;
+color:#70452D;
+padding: 0 30px 25px;
+font-size: 16px;
+font-weight:400;
+text-align:left;
+}
+
+.contact-body {
+    padding: 30px;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 20px;
+  }
+
+  /* Circular Picture - Left Side */
+  .profile-pic {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 5px solid #E8D8C3;
+    box-shadow: 0 5px 15px rgba(112, 69, 45, 0.2);
+  }
+
+  .contact-details {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    width: 100%;
+    text-align: left;
+  }
+
+  .detail-item {
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+  }
+
+  .detail-item span {
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    color: #8B4513;
+  }
+
+  .detail-item p, .detail-item a {
+    font-size: 16px;
+    color: ##64E37;
+    text-decoration: none;
+  }
+
+  .detail-item a:hover {
+    color: #70452D;
+    text-decoration: underline;
+  }
+
+  form {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    margin-top: 10px;
+  }
+
+  label {
+    font-weight: 600;
+    font-size: 14px;
+    text-align: left;
+  }
+
+  input, textarea {
+    width: 100%;
+    padding: 12px 15px;
+    border: 1.5px solid #E8D8C3;
+    border-radius: 10px;
+    background-color: #F7F3F0;
+    color: #795584;
+    font-size: 15px;
+    outline: none;
+  }
+
+  input:focus, textarea:focus {
+    border-color: #795584;
+  }
+
+  textarea {
+    resize: vertical;
+    min-height: 110px;
+  }
+
+  button {
+    background-color: #7B3F00;
+    color: #FFFFFF;
+    border: none;
+    padding: 14px 30px;
+    border-radius: 10px;
+    font-size: 16px;
+    font-weight: 700;
+    cursor: pointer;
+    margin-top: 5px;
+  }
+
+  button:hover {
+    background-color: #A67B5B;
+  }
+
+a {
+color:#795548;
+text-decoration:none;
+transition: 0.3s;
+}
+
+a:hover{
+color:#A0522D
+text-decoration:underline;
+}
+
+</style>
+</head>
+<body>
+
+<div class="contact-container">
+  <h1>Contact Me</h1>
+  <h2>Let's stay connected!</h2>
+
+  <div class="contact-body">
+    <!-- CHANGE THIS TO YOUR PHOTO -->
+    <img src="Capture.PNG" alt="Trisha Kaye Magramo" class="profile-pic">
+
+    <div class="contact-details">
+      <div class="detail-item">
+        <span>Contact Number</span>
+        <p>09096485339</p>
+      </div>
+
+      <div class="detail-item">
+        <span>Email Address</span>
+        <a href="mailto:magramotrishakaye95@gmail.com">magramotrishakaye95@gmail.com</a>
+      </div>
+
+      <div class="detail-item">
+        <span>Landline</span>
+        <p>None</p>
+      </div>
+    </div>
+
+    <form>
+      <label for="name">Your Name</label>
+      <input type="text" id="name" placeholder="Enter your name" required>
+
+      <label for="message">Your Message</label>
+      <textarea id="message" placeholder="Write your message here..." required></textarea>
+
+      <button type="submit">Send Message</button>
+    </form>
+  </div>
+</div>
+
+<nav class="navbar">
+<a href="index.html">Home Page</a>
+<a href="AboutMe.html">About Me</a>
+<a href="Contact.html">Contact Me</a>
+</nav>
+
+</body>
+</html>
